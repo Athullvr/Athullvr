@@ -4,16 +4,16 @@
 </p>
 
 <p align="center">
-  <a href="https://athulvr.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-202124?style=flat-square&logo=vercel&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/athul-vr-bb67a8379"><img src="https://img.shields.io/badge/LinkedIn-202124?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://x.com/Athulvroffical"><img src="https://img.shields.io/badge/X-202124?style=flat-square&logo=x&logoColor=white" /></a>
-  <a href="https://huggingface.co/athulvroffical"><img src="https://img.shields.io/badge/Hugging_Face-202124?style=flat-square&logo=huggingface&logoColor=white" /></a>
-  <a href="mailto:athulvr391@gmail.com"><img src="https://img.shields.io/badge/Email-202124?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://athulvr.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-181818?style=flat-square&logo=vercel&logoColor=d4d4d4" alt="Portfolio" /></a>
+  <a href="https://athulvr.vercel.app/athul-vr-resume.pdf"><img src="https://img.shields.io/badge/RÉSUMÉ-181818?style=flat-square" alt="Résumé" /></a>
+  <a href="https://www.linkedin.com/in/athul-vr-bb67a8379"><img src="https://img.shields.io/badge/LINKEDIN-181818?style=flat-square&logo=linkedin&logoColor=d4d4d4" alt="LinkedIn" /></a>
+  <a href="https://x.com/Athulvroffical"><img src="https://img.shields.io/badge/X-181818?style=flat-square&logo=x&logoColor=d4d4d4" alt="X" /></a>
+  <a href="https://huggingface.co/athulvroffical"><img src="https://img.shields.io/badge/HUGGING_FACE-181818?style=flat-square&logo=huggingface&logoColor=d4d4d4" alt="Hugging Face" /></a>
+  <a href="mailto:athulvr391@gmail.com"><img src="https://img.shields.io/badge/EMAIL-181818?style=flat-square&logo=gmail&logoColor=d4d4d4" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to_Internships_%26_Collaborations-238636?style=flat-square" />
-  · <a href="https://athulvr.vercel.app/athul-vr-resume.pdf">Résumé</a>
+  <samp>◉ OPEN TO INTERNSHIPS & COLLABORATIONS</samp>
 </p>
 
 I enjoy building things, testing ideas against reality, and learning whatever technology a problem demands.
