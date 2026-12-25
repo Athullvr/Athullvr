@@ -1,75 +1,130 @@
-# **The Algorithm — Prototype 01**
 
-This is a more abstract, mathematical direction. Instead of representing a particular technology, it represents computation, experimentation and problem-solving.
-
-The artwork is an original mathematical sculpture generated using 33 parametric curves. It isn't a downloaded banner or an existing README template.
-
-### **Design choices**
-
-- Monochrome typography and mathematical artwork.
-- Broad developer identity rather than a specialized job title.
-- Recognizable technology logos.
-- Compact project descriptions supported by experimental results.
-- Research, open-source investigations and hackathon achievements.
-- Open-to-opportunities status and verified social links.
-
-## **Try the complete README**
-
-**Complete Markdown source**
-
-README.md
-
-Ready to copy into your GitHub README editor.
-
-**Original vector artwork**
-
-algorithm.svg
-
-Scalable artwork, generated mathematically.
-
-## **How to preview it on GitHub**
-
-1. Upload the SVG to your profile repository as `assets/algorithm.svg`.
-2. Copy the contents of the new README into your [README editor](https://github.com/Athullvr/Athullvr/edit/main/README.md?utm_source=chatgpt.com).
-3. Select **Preview**.
-
-If you only want to experiment with the header first, add this to your existing README:
-
-```
 <p align="center">
-  <img src="assets/algorithm.svg" width="100%" 
-       alt="Athul V.R. — Developer and engineering student" />
+  <img src="algorithm.svg" width="100%" alt="Athul V.R." />
 </p>
-```
 
-## **Where we could take this design next**
+<p align="center">
+  <a href="https://athulvr.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-202124?style=flat-square&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/athul-vr-bb67a8379"><img src="https://img.shields.io/badge/LinkedIn-202124?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://x.com/Athulvroffical"><img src="https://img.shields.io/badge/X-202124?style=flat-square&logo=x&logoColor=white" /></a>
+  <a href="https://huggingface.co/athulvroffical"><img src="https://img.shields.io/badge/Hugging_Face-202124?style=flat-square&logo=huggingface&logoColor=white" /></a>
+  <a href="mailto:athulvr391@gmail.com"><img src="https://img.shields.io/badge/Email-202124?style=flat-square&logo=gmail&logoColor=white" /></a>
+</p>
 
-[attractor/16 Lorenz Ⅲ - Download Free 3D model by n- \[e29b8f7\] - Sketchfab](https://images.openai.com/static-rsc-4/mvCMQ1b3Y-MkKr01dbk3xRHR-bZeBriYvB75l9WgM0ldGm70G9fxCcysa_OtvOnUsb_xVLll_lZZ0Rr2ZjJ-crY4joyLSHdmNq1BAWdyrniaY33sE9x7716RR1iZphZwFXXBasuNLNpQN-pmtBfCCc8be1CYIBb-YLS6-vbsJR8?purpose=inline)
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to_Internships_%26_Collaborations-238636?style=flat-square" />
+  · <a href="https://athulvr.vercel.app/athul-vr-resume.pdf">Résumé</a>
+</p>
 
-**Strange Attractor**
+I enjoy building things, testing ideas against reality, and learning whatever technology a problem demands.
 
-Chaotic mathematical trajectories.
+My current interests span software engineering, machine learning, AI and research.
 
-[Adding a 3d animated torus to Github Readme | by Shaiq Kar | Medium](https://images.openai.com/static-rsc-4/mTp_QmxOpcaB24Alu14_95IdGJWNpcB5nHP72GDYAw0ZsWIlsMuY4wlnUIFI01aDWNNvBHUPdBJKhmkyoDiKSJiuvZYsLqe4yOmISAIH6eX2ydLG1tEQXW8CQR1UYEuQ-55ZltjWqzblZA0MODsjuVa3DX7i73q0L8IHgKMfoaA?purpose=inline)
+## Selected Work
 
-**ASCII Motion**
+| Project | What I'm exploring |
+|:---|:---|
+| [**NVTracker**](https://github.com/Athullvr/NVTracker) | Financial infrastructure for AI inference, connecting usage, infrastructure costs and billing. |
+| [**ExtractionLAB**](https://github.com/Athullvr/ExtractionLAB) | Small language model fine-tuning, structured information extraction and inference benchmarking. |
+| [**Celestin**](https://github.com/anton-kaitharan/celestin) | Collaborative work on persistent project memory and hybrid retrieval for AI coding agents. |
+| [**SkillScout**](https://github.com/Athullvr/SkillScraper) | MCP-based skill inspection and recommendation for coding agents. Currently a pilot. |
+| **Signal Lost** | Cooperative multiplayer game exploring low-bandwidth LAN networking and synchronization. |
 
-An animated mathematical sculpture.
+<details>
+<summary>More projects</summary>
 
-[abstract monochrome organic pattern of white flowing wavy lines. Generative texture.](https://images.openai.com/static-rsc-4/95e_lnO3cOi8Zj4X7FnE7h4wquznGOXbBbgOUhHy2LAydSnykOBp3BIWfLU_UW4a4NQp1u101WHtJRmraIB-Fox_apcBYaz_hQXCPA7lv2g7fIZMyCN8k6do42TR51aNnIbNRSv5_nhDYquBd7j25_C2bbeOHiF4h-iILxAnE63stQtU_3pFnvqwTn7qxdBX?purpose=inline)
+- [CascadeNet](https://github.com/Athullvr/CascadeNet) — Cascading infrastructure failure simulation.
+- [TelemetryIQ](https://github.com/Athullvr/TEAM-KORE-HFC) — ML-powered telemetry and anomaly detection.
+- [Sentinel](https://github.com/anugrahvibi/SentinelPushToProd) — Collaborative AI model security investigation.
+- [Citadel](https://github.com/Athullvr/Citadel) — Token consumption and cost forecasting.
+- [Metro Connect](https://github.com/Athullvr/Metro-Connect) — Offline-first transit planning and LLM assistance.
 
-**Flow Field**
+</details>
 
-Organic, algorithmically generated patterns.
+## Research & Experiments
 
-[Tim Zarki - 3D Artist in San Francisco, CA, USA :: Behance](https://images.openai.com/static-rsc-4/QrVcAspefiDJ2lf_KSytbCHxGnxikN8pFeczHSFMltIEZWGXekMeKcRIXxumVItNtm-GcI1UGLuj4vSGyloYapWT6dvjH0YxsSRVAsMxnBgF-rEmVvm6GibIYI4RmzOEkusa2gQ0H4993d80Yc1d6EF9jxjvi4gwaLZ-VLKr9NU?purpose=inline)
+- **ExtractionLAB:** Improved strict JSON validity from 3% to 99% and achieved 97% schema compliance on 100 paired validation records. Separate SGLang benchmarks achieved approximately 2.75× throughput at concurrency 4 versus 1, with increased latency. [Case study](https://athulvr.vercel.app/work/extractionlab).
+- **Celestin:** Investigating retrieval strategies and context optimization. Small-scale evaluations showed 22–35% context reduction without losing expected answers.
+- **RogueAttribute:** Exploring agent security using classical machine learning, small language models and hybrid decision architectures.
+- **Mem0:** [Performance investigation](https://github.com/mem0ai/mem0/pull/7103) exploring lazy materialization as an optimization. Not yet a merged contribution.
 
-**Recursion**
+## Toolkit
 
-Geometric structures built through repeated mathematical rules.
+**Programming Languages**
 
-I'd particularly like to experiment with an **animated strange attractor** next. It could become a signature visual unique to your GitHub profile.
+<img src="https://skillicons.dev/icons?i=python,c,java,js,ts,bash&theme=dark" />
 
-The current artwork has been rendered and visually checked. It is static, however, and the complete README hasn't been tested inside GitHub's renderer yet.
+**Machine Learning & Data Science**
 
-Nothing has been changed in your repository.
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" />
+
+![NumPy](https://img.shields.io/badge/NumPy-202124?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-202124?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-202124?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-202124?style=flat-square)
+![NetworkX](https://img.shields.io/badge/NetworkX-202124?style=flat-square)
+![Jupyter](https://img.shields.io/badge/Jupyter-202124?style=flat-square&logo=jupyter&logoColor=white)
+
+**AI Engineering & LLMs**
+
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-202124?style=flat-square&logo=huggingface&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-202124?style=flat-square)
+![PEFT](https://img.shields.io/badge/PEFT-202124?style=flat-square)
+![QLoRA](https://img.shields.io/badge/QLoRA-202124?style=flat-square)
+![SGLang](https://img.shields.io/badge/SGLang-202124?style=flat-square)
+![vLLM](https://img.shields.io/badge/vLLM-202124?style=flat-square)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-202124?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-202124?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-202124?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-202124?style=flat-square)
+
+**Backend, Web & Databases**
+
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,sqlite,supabase,react,vite,tailwind&theme=dark" />
+
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-202124?style=flat-square)
+![Pydantic](https://img.shields.io/badge/Pydantic-202124?style=flat-square)
+![pytest](https://img.shields.io/badge/pytest-202124?style=flat-square)
+
+**Infrastructure & Development**
+
+<img src="https://skillicons.dev/icons?i=linux,arch,docker,git,github,githubactions,prometheus,grafana,vercel,vscode,godot&perline=9&theme=dark" />
+
+![uv](https://img.shields.io/badge/uv-202124?style=flat-square)
+![Stripe](https://img.shields.io/badge/Stripe-202124?style=flat-square&logo=stripe&logoColor=white)
+![Kaggle](https://img.shields.io/badge/Kaggle-202124?style=flat-square&logo=kaggle&logoColor=white)
+
+## Milestones
+
+<div align="center">
+
+| **17+** | **4** | **2** | **60+** |
+|:---:|:---:|:---:|:---:|
+| Events | Podium finishes | First-place finishes | Students guided |
+
+</div>
+
+| Competition | Result |
+|:---|:---|
+| Hackathena 2026 — National | 🥇 First Place |
+| Webathon 2025 — CCE | 🥇 First Place |
+| Hack for Christ / BeachHack 2026 | 🥈 Second Place |
+| Astrava 2026 — Bengaluru | 🥉 Third Place |
+
+- **Anthropic Push to Prod** — Selected among 150 participants from 5,000 applicants.
+- **OpenAI Codex Nightline** — Selected among 100 participants.
+- **DevDay Exchange, Opus Build, Opus Day, All India FOSS Meet**
+
+## Beyond Code
+
+- IP & Research Lead — IEDC, Christ College of Engineering.
+- Social Media Coordinator — µLearn.
+- Technical community sessions guiding 60+ students.
+
+**Currently learning:** GPU architecture, CUDA programming, parallel computation and computer architecture.
+
+---
+
+<p align="center">
+  <a href="https://athulvr.vercel.app/">More about my work ↗</a>
+</p>
