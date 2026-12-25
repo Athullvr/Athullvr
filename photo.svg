@@ -1,0 +1,66 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="300" viewBox="0 0 1200 300">
+
+  <title>Athul V.R. — Developer and engineering student</title>
+
+  <defs>
+    <linearGradient id="bg" x2="100%" y2="100%">
+      <stop stop-color="#101113"></stop>
+      <stop offset="1" stop-color="#191b1f"></stop>
+    </linearGradient>
+
+    <linearGradient id="ink">
+      <stop stop-color="#656a73"></stop>
+      <stop offset=".5" stop-color="#e2e5e9"></stop>
+      <stop offset="1" stop-color="#858b95"></stop>
+    </linearGradient>
+
+    <path id="orbit" d="M-211 0 C -211 -103 -30 -106 97 -50 C 205 -3 211 56 119 77 C 25 99 -111 36 -158 -21 C -200 -71 -63 -102 76 -64 C 215 -27 244 53 136 82 C 19 114 -143 98 -211 0 Z"></path>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#737983" stroke-width=".6" opacity=".15"></path>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="12" fill="url(#bg)"></rect>
+  <rect x="682" y="26" width="490" height="248" fill="url(#grid)"></rect>
+
+  <path d="M642 45V255" stroke="#43464c"></path>
+
+  <g transform="translate(931 150)" fill="none" stroke="url(#ink)" stroke-width="1" opacity=".65">
+
+    <use transform="rotate(-16) scale(.99 .75)" href="#orbit"></use>
+    <use transform="rotate(-12) scale(.98 .80)" href="#orbit"></use>
+    <use transform="rotate(-8) scale(.97 .85)" href="#orbit"></use>
+    <use transform="rotate(-4) scale(.96 .90)" href="#orbit"></use>
+    <use transform="rotate(0) scale(.95 .95)" href="#orbit"></use>
+    <use transform="rotate(4) scale(.94 .95)" href="#orbit"></use>
+    <use transform="rotate(8) scale(.93 .90)" href="#orbit"></use>
+    <use transform="rotate(12) scale(.92 .85)" href="#orbit"></use>
+    <use transform="rotate(16) scale(.91 .80)" href="#orbit"></use>
+    <use transform="rotate(20) scale(.90 .75)" href="#orbit"></use>
+
+    <g transform="scale(-1 1)">
+      <use transform="rotate(-16) scale(.99 .75)" href="#orbit"></use>
+      <use transform="rotate(-12) scale(.98 .80)" href="#orbit"></use>
+      <use transform="rotate(-8) scale(.97 .85)" href="#orbit"></use>
+      <use transform="rotate(-4) scale(.96 .90)" href="#orbit"></use>
+      <use transform="rotate(0) scale(.95 .95)" href="#orbit"></use>
+      <use transform="rotate(4) scale(.94 .95)" href="#orbit"></use>
+      <use transform="rotate(8) scale(.93 .90)" href="#orbit"></use>
+      <use transform="rotate(12) scale(.92 .85)" href="#orbit"></use>
+      <use transform="rotate(16) scale(.91 .80)" href="#orbit"></use>
+      <use transform="rotate(20) scale(.90 .75)" href="#orbit"></use>
+    </g>
+  </g>
+
+  <g font-family="monospace">
+    <text x="54" y="103" font-size="15" fill="#a1a7af">hello, world.</text>
+
+    <text x="49" y="170" font-size="61" font-weight="bold" letter-spacing="-3" fill="#f3f3f3">Athul V.R.</text>
+
+    <text x="54" y="208" font-size="19" fill="#c0c4cb">Developer · Engineering student</text>
+
+    <text x="54" y="250" font-size="14" fill="#a1a7af">Software / AI / Research</text>
+  </g>
+</svg>
