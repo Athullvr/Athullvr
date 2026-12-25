@@ -181,6 +181,4 @@ Currently exploring:
 
 **Always curious. Always building.**
 
-[Portfolio ↗](https://athulvr.vercel.app/) · [Résumé ↗](https://athulvr.vercel.app/athul-vr-resume.pdf)
-
 </div>
