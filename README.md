@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="photo.svg" width="100%" alt="Athul V.R. — Developer and Engineering Student" />
+  <img src="download.gif" width="100%" alt="Athul V.R. — Developer and Engineering Student" />
 </p>
 
 <p align="center">
