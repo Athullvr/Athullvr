@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="algorithm.svg" width="100%" alt="Athul V.R." />
+  <img src="algorithm.svg" width="100%" alt="Athul V.R. — Developer and Engineering Student" />
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 I enjoy building things, testing ideas against reality, and learning whatever technology a problem demands.
 
-My current interests span software engineering, machine learning, AI and research.
+My current interests span software engineering, machine learning, artificial intelligence and research.
 
 ## Selected Work
 
@@ -31,15 +31,19 @@ My current interests span software engineering, machine learning, AI and researc
 | **Signal Lost** | Cooperative multiplayer game exploring low-bandwidth LAN networking and synchronization. |
 
 <details>
-<summary>More projects</summary>
+<summary><b>More projects</b></summary>
 
-- [CascadeNet](https://github.com/Athullvr/CascadeNet) — Cascading infrastructure failure simulation.
-- [TelemetryIQ](https://github.com/Athullvr/TEAM-KORE-HFC) — ML-powered telemetry and anomaly detection.
+<br/>
+
+- [CascadeNet](https://github.com/Athullvr/CascadeNet) — Cascading infrastructure failure simulation and emergency response planning.
+- [TelemetryIQ](https://github.com/Athullvr/TEAM-KORE-HFC) — ML-powered telemetry, anomaly detection and incident analysis.
 - [Sentinel](https://github.com/anugrahvibi/SentinelPushToProd) — Collaborative AI model security investigation.
-- [Citadel](https://github.com/Athullvr/Citadel) — Token consumption and cost forecasting.
+- [Citadel](https://github.com/Athullvr/Citadel) — Token consumption and cost forecasting for AI agents.
 - [Metro Connect](https://github.com/Athullvr/Metro-Connect) — Offline-first transit planning and LLM assistance.
 
 </details>
+
+[Explore all repositories →](https://github.com/Athullvr?tab=repositories)
 
 ## Research & Experiments
 
@@ -47,6 +51,7 @@ My current interests span software engineering, machine learning, AI and researc
 - **Celestin:** Investigating retrieval strategies and context optimization. Small-scale evaluations showed 22–35% context reduction without losing expected answers.
 - **RogueAttribute:** Exploring agent security using classical machine learning, small language models and hybrid decision architectures.
 - **Mem0:** [Performance investigation](https://github.com/mem0ai/mem0/pull/7103) exploring lazy materialization as an optimization. Not yet a merged contribution.
+- **NVTracker:** Investigating resource accounting, telemetry reconciliation and cost attribution for shared inference infrastructure. [Case study](https://athulvr.vercel.app/work/nvtracker).
 
 ## Toolkit
 
@@ -65,7 +70,7 @@ My current interests span software engineering, machine learning, AI and researc
 ![NetworkX](https://img.shields.io/badge/NetworkX-202124?style=flat-square)
 ![Jupyter](https://img.shields.io/badge/Jupyter-202124?style=flat-square&logo=jupyter&logoColor=white)
 
-**AI Engineering & LLMs**
+**AI Engineering & Large Language Models**
 
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-202124?style=flat-square&logo=huggingface&logoColor=white)
 ![Transformers](https://img.shields.io/badge/Transformers-202124?style=flat-square)
@@ -77,6 +82,7 @@ My current interests span software engineering, machine learning, AI and researc
 ![RAG](https://img.shields.io/badge/RAG-202124?style=flat-square)
 ![MCP](https://img.shields.io/badge/MCP-202124?style=flat-square)
 ![LangChain](https://img.shields.io/badge/LangChain-202124?style=flat-square)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-202124?style=flat-square&logo=openai&logoColor=white)
 
 **Backend, Web & Databases**
 
@@ -94,7 +100,34 @@ My current interests span software engineering, machine learning, AI and researc
 ![Stripe](https://img.shields.io/badge/Stripe-202124?style=flat-square&logo=stripe&logoColor=white)
 ![Kaggle](https://img.shields.io/badge/Kaggle-202124?style=flat-square&logo=kaggle&logoColor=white)
 
-## Milestones
+## Experience & Leadership
+
+### IP & Research Lead — IEDC
+
+**Christ College of Engineering**
+
+- Supporting institutional innovation, intellectual property rights and research initiatives.
+- Conducting IP awareness sessions and assisting student teams in preparing intellectual property applications.
+- Volunteering on the technical team for Belfort of Wall Street, a 30-hour startup simulation.
+- Supporting technical initiatives at the Thrissur District IEDC Summit.
+
+### Social Media Coordinator — µLearn
+
+**Christ College of Engineering**
+
+- Coordinating community communication, social media outreach and event publicity.
+- Supporting student-focused learning programmes and technical community engagement.
+
+### Technical Community & Mentorship
+
+Guided more than 60 students through technical community sessions covering:
+
+- Getting started with hackathons.
+- Approaching technical problems and project development.
+- Building a technical portfolio.
+- Discovering useful developer platforms, tools and learning resources.
+
+## Achievements & Milestones
 
 <div align="center">
 
@@ -104,27 +137,50 @@ My current interests span software engineering, machine learning, AI and researc
 
 </div>
 
-| Competition | Result |
-|:---|:---|
-| Hackathena 2026 — National | 🥇 First Place |
-| Webathon 2025 — CCE | 🥇 First Place |
-| Hack for Christ / BeachHack 2026 | 🥈 Second Place |
-| Astrava 2026 — Bengaluru | 🥉 Third Place |
+| Competition | Result | Project |
+|:---|:---|:---|
+| Hackathena 2026 — National | 🥇 First Place | CascadeNet |
+| Webathon 2025 — CCE | 🥇 First Place | Web Development |
+| Hack for Christ / BeachHack 2026 | 🥈 Second Place | TelemetryIQ |
+| Astrava 2026 — Bengaluru | 🥉 Third Place | CascadeNet |
 
-- **Anthropic Push to Prod** — Selected among 150 participants from 5,000 applicants.
-- **OpenAI Codex Nightline** — Selected among 100 participants.
-- **DevDay Exchange, Opus Build, Opus Day, All India FOSS Meet**
+### Selected Developer Events
 
-## Beyond Code
+- **Anthropic Push to Prod — Bengaluru:** Selected among 150 participants from 5,000 applicants.
+- **OpenAI Codex Nightline — Kochi Metro:** Selected among 100 participants.
+- **DevDay Exchange — Kochi:** Collaboratively developed Celestin.
+- **Opus Build & Opus Day — Bengaluru**
+- **All India FOSS Meet**
 
-- IP & Research Lead — IEDC, Christ College of Engineering.
-- Social Media Coordinator — µLearn.
-- Technical community sessions guiding 60+ students.
+<details>
+<summary>Other events & hackathons</summary>
 
-**Currently learning:** GPU architecture, CUDA programming, parallel computation and computer architecture.
+<br/>
+
+HackQuest '25 · HackBattle 2025 · KSSJE HackX 2026 · IEDC Cluster Hackathon · Codex Hackathons
+
+</details>
+
+## Education & Current Exploration
+
+**Christ College of Engineering, Irinjalakuda**
+
+B.Tech Computer Science & Engineering · 2029
+
+Currently exploring:
+
+- GPU Architecture and CUDA Programming
+- Parallel Computation
+- Operating Systems and Computer Architecture
+- Software Performance and Optimization
+- AI Infrastructure and Model Serving
 
 ---
 
-<p align="center">
-  <a href="https://athulvr.vercel.app/">More about my work ↗</a>
-</p>
+<div align="center">
+
+**Always curious. Always building.**
+
+[Portfolio ↗](https://athulvr.vercel.app/) · [Résumé ↗](https://athulvr.vercel.app/athul-vr-resume.pdf)
+
+</div>
